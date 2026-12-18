@@ -30,6 +30,46 @@ static const uint8_t fonte_X[7] = {0b10001, 0b10001, 0b01010, 0b00100, 0b01010, 
 static const uint8_t fonte_Y[7] = {0b10001, 0b10001, 0b01010, 0b00100, 0b00100, 0b00100, 0b00100};
 static const uint8_t fonte_Z[7] = {0b11111, 0b00001, 0b00010, 0b00100, 0b01000, 0b10000, 0b11111};
 
+// Fontes 5x7 das letras minúsculas a-z
+static const uint8_t fonte_a_min[7] = {0b00000, 0b00000, 0b01110, 0b00001, 0b01111, 0b10001, 0b01111};
+static const uint8_t fonte_b_min[7] = {0b10000, 0b10000, 0b10110, 0b11001, 0b10001, 0b11001, 0b10110};
+static const uint8_t fonte_c_min[7] = {0b00000, 0b00000, 0b01110, 0b10000, 0b10000, 0b10000, 0b01110};
+static const uint8_t fonte_d_min[7] = {0b00001, 0b00001, 0b00111, 0b10001, 0b10001, 0b10001, 0b01111};
+static const uint8_t fonte_e_min[7] = {0b00000, 0b00000, 0b01110, 0b10001, 0b11111, 0b10000, 0b01110};
+static const uint8_t fonte_f_min[7] = {0b00110, 0b01001, 0b01000, 0b11100, 0b01000, 0b01000, 0b01000};
+static const uint8_t fonte_g_min[7] = {0b00000, 0b01111, 0b10001, 0b10001, 0b01111, 0b00001, 0b01110};
+static const uint8_t fonte_h_min[7] = {0b10000, 0b10000, 0b10110, 0b11001, 0b10001, 0b10001, 0b10001};
+static const uint8_t fonte_i_min[7] = {0b00100, 0b00000, 0b01100, 0b00100, 0b00100, 0b00100, 0b01110};
+static const uint8_t fonte_j_min[7] = {0b00010, 0b00000, 0b00110, 0b00010, 0b00010, 0b10010, 0b01100};
+static const uint8_t fonte_k_min[7] = {0b10000, 0b10000, 0b10010, 0b10100, 0b11000, 0b10100, 0b10001};
+static const uint8_t fonte_l_min[7] = {0b01100, 0b00100, 0b00100, 0b00100, 0b00100, 0b00100, 0b01110};
+static const uint8_t fonte_m_min[7] = {0b00000, 0b00000, 0b11010, 0b10101, 0b10101, 0b10001, 0b10001};
+static const uint8_t fonte_n_min[7] = {0b00000, 0b00000, 0b10110, 0b11001, 0b10001, 0b10001, 0b10001};
+static const uint8_t fonte_o_min[7] = {0b00000, 0b00000, 0b01110, 0b10001, 0b10001, 0b10001, 0b01110};
+static const uint8_t fonte_p_min[7] = {0b00000, 0b10110, 0b11001, 0b10001, 0b11001, 0b10000, 0b10000};
+static const uint8_t fonte_q_min[7] = {0b00000, 0b01101, 0b10011, 0b10001, 0b01111, 0b00001, 0b00001};
+static const uint8_t fonte_r_min[7] = {0b00000, 0b00000, 0b10110, 0b11001, 0b10000, 0b10000, 0b10000};
+static const uint8_t fonte_s_min[7] = {0b00000, 0b00000, 0b01111, 0b10000, 0b01110, 0b00001, 0b11110};
+static const uint8_t fonte_t_min[7] = {0b00100, 0b00100, 0b01110, 0b00100, 0b00100, 0b00100, 0b00011};
+static const uint8_t fonte_u_min[7] = {0b00000, 0b00000, 0b10001, 0b10001, 0b10001, 0b10011, 0b01101};
+static const uint8_t fonte_v_min[7] = {0b00000, 0b00000, 0b10001, 0b10001, 0b10001, 0b01010, 0b00100};
+static const uint8_t fonte_w_min[7] = {0b00000, 0b00000, 0b10001, 0b10001, 0b10101, 0b10101, 0b01010};
+static const uint8_t fonte_x_min[7] = {0b00000, 0b00000, 0b10001, 0b01010, 0b00100, 0b01010, 0b10001};
+static const uint8_t fonte_y_min[7] = {0b00000, 0b10001, 0b10001, 0b01111, 0b00001, 0b10001, 0b01110};
+static const uint8_t fonte_z_min[7] = {0b00000, 0b00000, 0b11111, 0b00010, 0b00100, 0b01000, 0b11111};
+
+// Fontes 5x7 dos Números 0-9
+static const uint8_t fonte_0[7] = {0b01110, 0b10001, 0b10011, 0b10101, 0b11001, 0b10001, 0b01110};
+static const uint8_t fonte_1[7] = {0b00100, 0b01100, 0b00100, 0b00100, 0b00100, 0b00100, 0b01110};
+static const uint8_t fonte_2[7] = {0b01110, 0b10001, 0b00001, 0b00010, 0b00100, 0b01000, 0b11111};
+static const uint8_t fonte_3[7] = {0b11110, 0b00001, 0b00001, 0b01110, 0b00001, 0b00001, 0b11110};
+static const uint8_t fonte_4[7] = {0b00010, 0b00110, 0b01010, 0b10010, 0b11111, 0b00010, 0b00010};
+static const uint8_t fonte_5[7] = {0b11111, 0b10000, 0b10000, 0b11110, 0b00001, 0b00001, 0b11110};
+static const uint8_t fonte_6[7] = {0b01110, 0b10000, 0b10000, 0b11110, 0b10001, 0b10001, 0b01110};
+static const uint8_t fonte_7[7] = {0b11111, 0b00001, 0b00010, 0b00100, 0b01000, 0b01000, 0b01000};
+static const uint8_t fonte_8[7] = {0b01110, 0b10001, 0b10001, 0b01110, 0b10001, 0b10001, 0b01110};
+static const uint8_t fonte_9[7] = {0b01110, 0b10001, 0b10001, 0b01111, 0b00001, 0b00001, 0b01110};
+
 static void st7735_command(st7735_t *dev, uint8_t command) {
     gpio_set_level(dev->pin_dc, 0);
     spi_transaction_t t = {
@@ -109,6 +149,7 @@ void st7735_draw_char(st7735_t *dev, uint16_t x, uint16_t y, char caractere, uin
     const uint8_t *fonte = NULL;
 
     switch (caractere) {
+        // Letras Maiúsculas
         case 'A': fonte = fonte_A; break;
         case 'B': fonte = fonte_B; break;
         case 'C': fonte = fonte_C; break;
@@ -135,6 +176,47 @@ void st7735_draw_char(st7735_t *dev, uint16_t x, uint16_t y, char caractere, uin
         case 'X': fonte = fonte_X; break;
         case 'Y': fonte = fonte_Y; break;
         case 'Z': fonte = fonte_Z; break;
+
+        // Letras Minúsculas
+        case 'a': fonte = fonte_a_min; break;
+        case 'b': fonte = fonte_b_min; break;
+        case 'c': fonte = fonte_c_min; break;
+        case 'd': fonte = fonte_d_min; break;
+        case 'e': fonte = fonte_e_min; break;
+        case 'f': fonte = fonte_f_min; break;
+        case 'g': fonte = fonte_g_min; break;
+        case 'h': fonte = fonte_h_min; break;
+        case 'i': fonte = fonte_i_min; break;
+        case 'j': fonte = fonte_j_min; break;
+        case 'k': fonte = fonte_k_min; break;
+        case 'l': fonte = fonte_l_min; break;
+        case 'm': fonte = fonte_m_min; break;
+        case 'n': fonte = fonte_n_min; break;
+        case 'o': fonte = fonte_o_min; break;
+        case 'p': fonte = fonte_p_min; break;
+        case 'q': fonte = fonte_q_min; break;
+        case 'r': fonte = fonte_r_min; break;
+        case 's': fonte = fonte_s_min; break;
+        case 't': fonte = fonte_t_min; break;
+        case 'u': fonte = fonte_u_min; break;
+        case 'v': fonte = fonte_v_min; break;
+        case 'w': fonte = fonte_w_min; break;
+        case 'x': fonte = fonte_x_min; break;
+        case 'y': fonte = fonte_y_min; break;
+        case 'z': fonte = fonte_z_min; break;
+        
+        // Números
+        case '0': fonte = fonte_0; break;
+        case '1': fonte = fonte_1; break;
+        case '2': fonte = fonte_2; break;
+        case '3': fonte = fonte_3; break;
+        case '4': fonte = fonte_4; break;
+        case '5': fonte = fonte_5; break;
+        case '6': fonte = fonte_6; break;
+        case '7': fonte = fonte_7; break;
+        case '8': fonte = fonte_8; break;
+        case '9': fonte = fonte_9; break;
+
         default: return;
     }
 

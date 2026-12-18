@@ -24,6 +24,12 @@
 #define COLOR_RED     0xF800
 #define COLOR_GREEN   0x07E0
 #define COLOR_BLUE    0x001F
+#define COLOR_YELLOW 0xFFE0
+#define COLOR_GRAY   0x8410
+#define COLOR_NAVY_DARK   0x10EF  // Fundo principal da tela
+#define COLOR_TEAL_DARK   0x02A9  // Fundo do retângulo da opção selecionada
+#define COLOR_SILVER      0xC618  // Texto dos itens não selecionados
+#define COLOR_YELLOW      0xFFE0  // Texto e seta da opção selecionada
 
 // Estrutura do Display
 typedef struct {
